@@ -1,0 +1,4 @@
+Welcome to the Machine-Learning wiki!
+To install NumPy with the package manager for Python 3, run:
+pip install numpy
+https://www.w3schools.com/python/python_ml_mean_median_mode.asp
