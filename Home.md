@@ -1,4 +1,9 @@
 Welcome to the Machine-Learning wiki!
+8.10
+[Visual Studio Code Pylance (report Missing Imports )]
+https://stackoverflow.com/questions/71918703/visual-studio-code-pylance-report-missing-imports
+
+8.9
 That is what Machine Learning is for! Analyzing data and predicting the outcome!
 https://www.w3schools.com/python/python_ml_mean_median_mode.asp
 
