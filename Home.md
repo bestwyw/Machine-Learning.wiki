@@ -1,4 +1,9 @@
 ## Welcome to the Machine-Learning wiki!
+8.11 PM\
+print(i,",",sep = "",end = "")\
+**The % you see there might actually be your shell prompt, and not part of your program output.**\
+https://stackoverflow.com/questions/36270945/percent-sign-at-the-end-of-the-output-of-python-script
+
 8.10 PM\
 ok, forget it, this reminded me that sometimes I can be stupid. :)\
 named my test file fuzzywuzzy.py, didn't think about it, and on import he tried to import itself.\
